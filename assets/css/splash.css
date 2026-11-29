@@ -1,0 +1,25 @@
+/* Patchdex "coming soon" page. UIkit (uikit.min.css) loads first, then this file.
+   Colours match the main site. Change them in :root. */
+@font-face { font-family: "Red Hat Text"; font-weight: 300 700; font-style: normal; font-display: swap; src: url("../fonts/red-hat-text-latin.woff2") format("woff2"); }
+
+:root {
+  --pd-bg-top:    #20202b;   /* page gradient, top    */
+  --pd-bg-bottom: #2a2c3d;   /* page gradient, bottom */
+  --pd-text:      #e2e2e2;
+  --pd-text-dim:  #a9adbb;
+  --pd-font-body: "Red Hat Text", -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+
+html { background: var(--pd-bg-bottom); }
+body {
+  font-family: var(--pd-font-body);
+  color: var(--pd-text);
+  min-height: 100vh;
+  background: linear-gradient(180deg, var(--pd-bg-top) 0%, var(--pd-bg-bottom) 100%) fixed;
+}
+h1 { font-family: var(--pd-font-body); font-weight: 700; color: #fff; }
+
+.pd-logo img { height: 96px; }                 /* logo size */
+.pd-line { max-width: 640px; margin-left: auto; margin-right: auto; color: var(--pd-text-dim); }
+.pd-shot { width: 100%; max-width: 1400px; height: auto; }   /* screenshot: as wide as the page, up to 1400px */
+@media (max-width: 639px) { .pd-logo img { height: 64px; } }
