@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Patchdex</title>
+    <!-- Newest release first; scripts/release.sh adds each one below this line. -->
+    <item>
+      <title>Patchdex 1.0 (2)</title>
+      <pubDate>Mon, 30 Nov 2026 19:11:04 +0000</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/patchdex/patchdex.github.io/releases/download/v1.0-2/Patchdex-1.0-2.zip" type="application/octet-stream" sparkle:edSignature="X3RQDho/fH105FJsPHm18g1/BtyJBdwurUCx2/BRL3eEAP8FOlwdaa601myxz0Opdr/X3mdaoNvhFlo6moi4BQ==" length="18738091"/>
+    </item>
+    <item>
+      <title>Patchdex 1.0 (1)</title>
+      <pubDate>Mon, 30 Nov 2026 18:53:55 +0000</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/patchdex/patchdex.github.io/releases/download/v1.0-1/Patchdex-1.0-1.zip" type="application/octet-stream" sparkle:edSignature="YDIL6bhQaGc0Jg04GCjCG5e0Dt70Tksk6EHAxH2VdP3cdHrp6NOIAUNRRMiLLT8mgwsdwhypQ/FLXItUg75BBg==" length="17919682"/>
+    </item>
+  </channel>
+</rss>
