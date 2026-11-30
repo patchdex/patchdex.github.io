@@ -9,7 +9,7 @@
       <sparkle:version>2</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/patchdex/patchdex.github.io/releases/download/v1.0-2/Patchdex-1.0-2.zip" type="application/octet-stream" sparkle:edSignature="X3RQDho/fH105FJsPHm18g1/BtyJBdwurUCx2/BRL3eEAP8FOlwdaa601myxz0Opdr/X3mdaoNvhFlo6moi4BQ==" length="18738091"/>
+      <enclosure url="https://github.com/patchdex/patchdex.github.io/releases/download/v1.0-2/Patchdex-1.0-2.zip" type="application/octet-stream" sparkle:edSignature="zISqlsy2UoTV+U9hfWeLCWWh2SOGfqve19kZxM3BaH+9RIbJ28Y94tTDLkcsWLyeBirh7OZcBV/SrQ2Kc7DOBA==" length="18674181"/>
     </item>
     <item>
       <title>Patchdex 1.0 (1)</title>
