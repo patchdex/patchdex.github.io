@@ -23,3 +23,5 @@ h1 { font-family: var(--pd-font-body); font-weight: 700; color: #fff; }
 .pd-line { max-width: 640px; margin-left: auto; margin-right: auto; color: var(--pd-text-dim); }
 .pd-shot { width: 100%; max-width: 1400px; height: auto; }   /* screenshot: as wide as the page, up to 1400px */
 @media (max-width: 639px) { .pd-logo img { height: 64px; } }
+.pd-video { max-width: 1000px; margin: 0 auto; aspect-ratio: 16 / 9; }   /* video: 16:9 box, up to 1000px wide */
+.pd-video iframe { width: 100%; height: 100%; border: 0; border-radius: 10px; }
