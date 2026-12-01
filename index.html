@@ -16,9 +16,9 @@
       <p class="uk-text-lead pd-line">A patch librarian and live-audition host for Audio Unit instruments that works alongside Logic Pro.</p>
     </div>
     <div class="uk-container uk-margin-medium-top">
-      <!-- Download button: links to the zip on the GitHub release. For the next beta, change v1.0-4 and Patchdex-1.0-4.zip in the link and the number in the button text. -->
+      <!-- Download button: assets/js/latest-release.js updates the link and the beta number from the newest GitHub release. The link and text here are only the fallback if that script cannot run. -->
       <div class="uk-flex uk-flex-center uk-flex-wrap pd-buttons">
-        <a class="uk-button uk-button-primary uk-button-large" href="https://github.com/patchdex/patchdex.github.io/releases/download/v1.0-4/Patchdex-1.0-4.zip">Download Beta 4</a>
+        <a id="pd-download" class="uk-button uk-button-primary uk-button-large" href="https://github.com/patchdex/patchdex.github.io/releases/download/v1.0-4/Patchdex-1.0-4.zip">Download Beta 4</a>
         <a class="uk-button uk-button-default uk-button-large" href="#walkthrough" uk-scroll>View the Walkthrough Video</a>
       </div>
       <p class="uk-text-small pd-line pd-wide uk-margin-top uk-margin-remove-bottom">macOS 13 or later · Apple Silicon and Intel · Full Logic Pro 12 and 13 support · Limited GarageBand and MainStage support</p>
@@ -36,5 +36,6 @@
       </div>
     </div>
   </main>
+  <script src="assets/js/latest-release.js"></script>
 </body>
 </html>
