@@ -11,7 +11,8 @@
     .then(function (list) {
       var rel = list.filter(function (x) { return !x.draft; })[0];                 // newest release first
       var zip = rel && rel.assets.filter(function (a) { return /\.zip$/i.test(a.name); })[0];
-      if (!zip) return;
+      /* safety: only accept a download link on github.com under the patchdex account */
+      if (!zip || zip.browser_download_url.indexOf("https://github.com/patchdex/") !== 0) return;
       var m = /\((\d+)\)/.exec(rel.name || "") || /-(\d+)$/.exec(rel.tag_name || "");
       btn.href = zip.browser_download_url;
       if (m) btn.textContent = "Download Beta " + m[1];
