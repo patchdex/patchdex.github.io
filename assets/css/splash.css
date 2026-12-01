@@ -26,7 +26,7 @@ h1 { font-family: var(--pd-font-body); font-weight: 700; color: #fff; }
 .pd-video { max-width: 1000px; margin: 0 auto; aspect-ratio: 16 / 9; }   /* video: 16:9 box, up to 1000px wide */
 .pd-video iframe { width: 100%; height: 100%; border: 0; border-radius: 10px; }
 .pd-buttons { gap: 24px; }   /* space between the two buttons */
-.pd-buttons .uk-button { border-radius: 999px; padding-left: 36px; padding-right: 36px; }   /* fully rounded (pill) buttons; change 999px to e.g. 10px for softer corners */
+.pd-buttons .uk-button { border-radius: 10px; padding-left: 36px; padding-right: 36px; }   /* fully rounded buttons; corner roundness: raise for rounder, 999px = full pill */
 .uk-light .uk-button-primary { background: #5AA2FF; color: #0f1220; }   /* site blue */
 .uk-light .uk-button-primary:hover { background: #7bb6ff; color: #0f1220; }
 .pd-soon { font-size: 1.15rem; color: var(--pd-text); margin: 28px 0 0; }   /* "coming soon" line: larger, with space above */
