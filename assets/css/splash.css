@@ -25,3 +25,9 @@ h1 { font-family: var(--pd-font-body); font-weight: 700; color: #fff; }
 @media (max-width: 639px) { .pd-logo img { height: 64px; } }
 .pd-video { max-width: 1000px; margin: 0 auto; aspect-ratio: 16 / 9; }   /* video: 16:9 box, up to 1000px wide */
 .pd-video iframe { width: 100%; height: 100%; border: 0; border-radius: 10px; }
+.pd-buttons { gap: 12px; }   /* space between the two buttons */
+.uk-light .uk-button-primary { background: #5AA2FF; color: #0f1220; }   /* site blue */
+.uk-light .uk-button-primary:hover { background: #7bb6ff; color: #0f1220; }
+.pd-soon { font-size: 1.15rem; color: var(--pd-text); margin: 28px 0 0; }   /* "coming soon" line: larger, with space above */
+.uk-light .uk-button { text-transform: none; }   /* buttons in normal case, not all caps */
+.pd-line.pd-wide { max-width: 860px; }   /* the macOS / support line fits on one line on wide screens */

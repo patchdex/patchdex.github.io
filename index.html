@@ -3,24 +3,33 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Patchdex: coming soon</title>
-  <meta name="description" content="A patch librarian and live-audition host for Audio Unit instruments that works alongside Logic Pro. Coming soon.">
+  <title>Patchdex: now in beta</title>
+  <meta name="description" content="A patch librarian and live-audition host for Audio Unit instruments that works alongside Logic Pro. Now in beta.">
   <link rel="stylesheet" href="assets/css/uikit.min.css">
-  <link rel="stylesheet" href="assets/css/splash.css?v=2">
+  <link rel="stylesheet" href="assets/css/splash.css?v=4">
 </head>
 <body class="uk-light">
   <main class="uk-section uk-text-center">
     <div class="uk-container">
       <div class="pd-logo"><img src="assets/img/patchdex-logo.svg" alt="Patchdex"></div>
-      <h1 class="uk-heading-medium uk-margin-medium-top uk-margin-small-bottom">Coming soon</h1>
+      <h1 class="uk-heading-medium uk-margin-medium-top uk-margin-small-bottom">Now in Beta</h1>
       <p class="uk-text-lead pd-line">A patch librarian and live-audition host for Audio Unit instruments that works alongside Logic Pro.</p>
     </div>
-    <div class="uk-container uk-container-large uk-margin-large-top">
+    <div class="uk-container uk-margin-medium-top">
+      <!-- Download button: links to the zip on the GitHub release. For the next beta, change v1.0-4 and Patchdex-1.0-4.zip in the link and the number in the button text. -->
+      <div class="uk-flex uk-flex-center uk-flex-wrap pd-buttons">
+        <a class="uk-button uk-button-primary uk-button-large" href="https://github.com/patchdex/patchdex.github.io/releases/download/v1.0-4/Patchdex-1.0-4.zip">Download Beta 4</a>
+        <a class="uk-button uk-button-default uk-button-large" href="#walkthrough" uk-scroll>View the Walkthrough Video</a>
+      </div>
+      <p class="uk-text-small pd-line pd-wide uk-margin-top uk-margin-remove-bottom">macOS 13 or later · Apple Silicon and Intel · Full Logic Pro 12 and 13 support · Limited GarageBand and MainStage support</p>
+      <p class="pd-soon">Full website and documentation coming soon!</p>
+    </div>
+    <div class="uk-container uk-container-large uk-margin-medium-top">
       <img class="pd-shot" src="assets/img/patchdex-screenshot.webp" alt="The Patchdex main window, showing a library of patches" width="1959" height="1084">
     </div>
     <!-- Beta walkthrough video. youtube-nocookie.com keeps YouTube from setting cookies until the video is played.
          To change the video, replace the ID (sgLZ1UWuP00) in the src. -->
-    <div class="uk-container uk-margin-large-top">
+    <div id="walkthrough" class="uk-container uk-margin-large-top">
       <h2 class="uk-heading-small uk-margin-small-bottom">Beta Walkthrough</h2>
       <div class="pd-video">
         <iframe src="https://www.youtube-nocookie.com/embed/sgLZ1UWuP00" title="Patchdex Beta Walkthrough" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
