@@ -4,6 +4,16 @@
     <title>Patchdex</title>
     <!-- Newest release first; scripts/release.sh adds each one below this line. -->
     <item>
+      <title>Patchdex 1.0 (5)</title>
+      <pubDate>Wed, 02 Dec 2026 03:37:32 +0000</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <patchdex:betaEnds>2026-12-15</patchdex:betaEnds>
+      <description><![CDATA[<p>Beta terms to agree to at first launch, a new import window that reads all your presets, Show in Finder fixed, plugins bigger than the screen stay reachable, and smoother sound analysis.</p>]]></description>
+      <enclosure url="https://github.com/patchdex/patchdex.github.io/releases/download/v1.0-5/Patchdex-1.0-5.zip" type="application/octet-stream" sparkle:edSignature="R3LpJife9H6jfp6nX4dc0u6o5zvi0k7BKqplstkB2YOlCMl1O3kFqTwx0U6VbrgALrRjU5nI6/jnbC4uJ+MxBg==" length="18915532"/>
+    </item>
+    <item>
       <title>Patchdex 1.0 (4)</title>
       <pubDate>Tue, 01 Dec 2026 18:26:19 +0000</pubDate>
       <sparkle:version>4</sparkle:version>
