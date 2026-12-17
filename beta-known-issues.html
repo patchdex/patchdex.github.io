@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patchdex Beta 7 - Known Issues</title>
+<meta name="description" content="Problems we already know about in Patchdex Beta 7, with workarounds.">
+<link rel="canonical" href="https://patchdex.app/beta-known-issues.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Patchdex: now in beta">
+<meta property="og:title" content="Patchdex Beta 7: Known Issues">
+<meta property="og:description" content="Problems we already know about in Patchdex Beta 7, with workarounds.">
+<meta property="og:url" content="https://patchdex.app/beta-known-issues.html">
+<meta property="og:image" content="https://patchdex.app/media/SocialPatchdex.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://patchdex.app/"},{"@type":"ListItem","position":2,"name":"Patchdex Beta 7: Known Issues","item":"https://patchdex.app/beta-known-issues.html"}]}</script>
+<meta name="color-scheme" content="dark">
+<link rel="preload" href="fonts/red-hat-text-latin.woff2" as="font" crossorigin>
+<style>html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}</style>
+<link rel="stylesheet" href="css/site.47fc00e4.css">
+<link rel="icon" type="image/svg+xml" href="media/favicon.svg">
+<link rel="icon" href="media/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="media/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="media/favicon-192.png">
+<link rel="apple-touch-icon" href="media/apple-touch-icon.png">
+</head>
+<body class="uk-light">
+<a class="tm-skip" href="#main">Skip to main content</a>
+<header class="tm-header"></header>
+<main id="main" class="tm-main"><div class="uk-section uk-section-default"><div class="uk-container uk-container-small"><div class="uk-grid" uk-grid><div class="uk-width-1-1"><div class="tm-logo-box uk-margin-remove-bottom uk-text-center"><a class="uk-logo tm-logo-80" href="index.html"><img src="media/patchdex-logo.svg" alt="Patchdex: now in beta" fetchpriority="high"></a></div>
+<h1 class="uk-heading-small uk-margin-bottom uk-margin-large-top">Beta 7: Known Issues</h1>
+<div class="uk-text-lead uk-margin-bottom"><p>These are problems we already know about. You don't need to report them, but if you run into one and something else seems off too, a feedback report always helps (Help ▸ Send Feedback).</p>
+</div>
+<h2 class="uk-margin-bottom uk-margin-large-top">Plugins</h2>
+<ul class="uk-list uk-list-disc uk-margin-bottom"><li><strong>Kontakt 8 asks to save when nothing changed.</strong> Closing a Kontakt 8 window can ask whether to keep your changes even if you didn't touch anything. It's safe to click Don't Save. We're working on it.</li><li><strong>The mouse pointer disappears in some plugin windows.</strong> After you drag a knob in some plugins (Arturia especially), the pointer can stay hidden inside the plugin window. Move it outside the window and it comes back. This happens because Patchdex runs plugins in a separate process, so a plugin crash can't take Patchdex down with it. If it bothers you with one plugin, right-click that plugin in the Plugins tab and turn off Crash Protection. The pointer then behaves, but a crash in that plugin can close Patchdex.</li><li><strong>Kontakt multis look like instruments.</strong> Kontakt multis show up in the list next to the instruments. They have a "Multi" tag you can filter by, but nothing on the row itself says it's a multi yet. A badge is coming in Beta 8.</li><li><strong>Three KORG instruments aren't listed yet.</strong> Sounds for KORG's ARP 2600, EP-1 and VOX Super Continental don't show up in All Patches yet. Support for them is coming in Beta 8.</li></ul>
+<h2 class="uk-margin-bottom uk-margin-large-top">Previews</h2>
+<ul class="uk-list uk-list-disc uk-margin-bottom"><li><strong>On macOS 15, some Kontakt previews won't play.</strong> Apple's audio decoder on macOS 15 can't read all of Kontakt's own preview files. The sounds themselves still load and play fine. We plan to fix this in Beta 8.</li><li><strong>Multi-channel patches don't get previews.</strong> Logic loads one channel strip at a time, so Patchdex can't record a patch with several channels yet.</li></ul>
+<h2 class="uk-margin-bottom uk-margin-large-top">Logic</h2>
+<ul class="uk-list uk-list-disc uk-margin-bottom"><li><strong>AU3 sounds can show "Untitled" in Logic.</strong> When you drag a sound that uses an AU3 plugin into Logic, the plugin header can say "Untitled." Logic does this with its own saved patches too, so it's a Logic issue. The sound itself is correct.</li><li><strong>Logic can reuse an earlier patch name.</strong> Now and then, after you drag a patch into Logic, later patches you drag get the earlier patch's name on their track. Restarting Logic clears it. Some plugins (Analog Lab V and Alchemy) can also rename their track a moment after loading.</li><li><strong>Sends, pan and volume don't come along.</strong> Sending a sound to Logic brings the instrument and its effects, but not the channel's sends, pan or volume.</li></ul>
+<h2 class="uk-margin-bottom uk-margin-large-top">Assistant</h2>
+<ul class="uk-list uk-list-disc uk-margin-bottom"><li><strong>The AI assistant is experimental.</strong> It can misunderstand a request or pick the wrong sound. Anything it changes in your library can be undone.</li></ul>
+<div class="uk-text-small uk-text-muted uk-margin-bottom uk-margin-large-top tm-line uk-text-center"><p><a href="index.html">Back to Home</a></p></div></div></div></div></div></main>
+<footer class="tm-footer"></footer>
+<script src="js/core.daedd7bd.js"></script>
+<script data-goatcounter="https://patchdex.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

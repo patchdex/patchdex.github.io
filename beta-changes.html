@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patchdex Beta 7 - What's New</title>
+<meta name="description" content="What's new, safer and fixed in Patchdex Beta 7.">
+<link rel="canonical" href="https://patchdex.app/beta-changes.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Patchdex: now in beta">
+<meta property="og:title" content="Patchdex Beta 7: What's New">
+<meta property="og:description" content="What's new, safer and fixed in Patchdex Beta 7.">
+<meta property="og:url" content="https://patchdex.app/beta-changes.html">
+<meta property="og:image" content="https://patchdex.app/media/SocialPatchdex.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://patchdex.app/"},{"@type":"ListItem","position":2,"name":"Patchdex Beta 7: What's New","item":"https://patchdex.app/beta-changes.html"}]}</script>
+<meta name="color-scheme" content="dark">
+<link rel="preload" href="fonts/red-hat-text-latin.woff2" as="font" crossorigin>
+<style>html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}</style>
+<link rel="stylesheet" href="css/site.47fc00e4.css">
+<link rel="icon" type="image/svg+xml" href="media/favicon.svg">
+<link rel="icon" href="media/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="media/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="media/favicon-192.png">
+<link rel="apple-touch-icon" href="media/apple-touch-icon.png">
+</head>
+<body class="uk-light">
+<a class="tm-skip" href="#main">Skip to main content</a>
+<header class="tm-header"></header>
+<main id="main" class="tm-main"><div class="uk-section uk-section-default"><div class="uk-container uk-container-small"><div class="uk-grid" uk-grid><div class="uk-width-1-1"><div class="tm-logo-box uk-margin-remove-bottom uk-text-center"><a class="uk-logo tm-logo-80" href="index.html"><img src="media/patchdex-logo.svg" alt="Patchdex: now in beta" fetchpriority="high"></a></div>
+<h1 class="uk-heading-small uk-margin-bottom uk-margin-large-top">Beta 7: What's New</h1>
+<div class="uk-text-lead uk-margin-bottom"><p>Beta 7 is mostly about making Patchdex safer and steadier. A lot of the work happened behind the scenes, so your library and files hold up even if something crashes or freezes. There are some nice new things too.</p></div>
+<h2 class="uk-margin-bottom uk-margin-large-top">New</h2>
+<ul class="uk-list uk-list-disc uk-margin-bottom"><li><strong>Maker previews.</strong> Many makers include their own NKS audio previews. Patchdex now finds them and plays them in All Patches without loading the plugin. Patches in My Library that don't have a preview yet use them too.</li><li><strong>Previews for stubborn plugins.</strong> Some plugins, like Vienna and a few UJAM and Arturia instruments, hang or refuse when Patchdex makes previews quickly in the background. Those now record in real time instead, with no sound through your speakers.</li><li><strong>Logic previews in the background.</strong> Making a preview of one Logic sound now runs in a small strip under the filter bar, so you can keep working. A small window only pops up when Logic needs you, or if something goes wrong.</li><li><strong>Sampler preview checks.</strong> Sampler previews are checked for gaps and stutters. If a new preview has them, Patchdex offers to record it in Logic instead. Manage ▸ Find Sampler Previews With Gaps finds the ones already made.</li><li><strong>Select None.</strong> Edit ▸ Select None (Command-D) clears a selection in My Library, All Patches and the Logic Library.</li><li><strong>Logic Library HUD.</strong> The HUD now opens on the side you came from. From the Logic Library tab it opens on Logic's sounds, grouped by engine. The Logic Library tab also gets the Live menu.</li><li><strong>Auto Assign Instruments (experimental).</strong> Fills in obvious Instruments from a sound's name, plugin and tags, with a summary and Undo.</li><li><strong>Arturia choice.</strong> Preferences ▸ Plugins lets you choose whether Arturia sounds in All Patches open in their own instrument or in Analog Lab V.</li><li><strong>Check for updates switch.</strong> Preferences ▸ General ▸ Updates lets you turn automatic update checks off.</li><li><strong>Move to Applications.</strong> If you open Patchdex from Downloads or the disk image, it offers to move itself to Applications, so updates can install.</li><li><strong>Badges for new Instruments.</strong> When you add an Instrument, a Badge field fills in as you type the name.</li></ul>
+<h2 class="uk-margin-bottom uk-margin-large-top">Safer</h2>
+<ul class="uk-list uk-list-disc uk-margin-bottom"><li><strong>Crash and freeze protection.</strong> If Patchdex or a plugin crashes in the middle of a delete, import, move or save, the next launch finishes or undoes it safely. Patchdex only touches files that still look exactly as it left them.</li><li><strong>Sounds that crash a plugin.</strong> A sound is only marked as a crasher after it crashes twice, not once. A crash while you're playing something else doesn't count against it.</li><li><strong>Stuck plugins.</strong> A plugin that hangs while making previews or loading now fails just that one sound, instead of freezing the app or stopping the whole run.</li><li><strong>Quitting during previews.</strong> Quitting waits for the current preview, so nothing is left half-written.</li><li><strong>Convert to Kontakt 8.</strong> It never moves a file you keep in your own folders, a factory file or a paired file to the Trash. Only Patchdex's own unused files go.</li><li><strong>Missing files.</strong> Opening a patch whose file is gone tells you so and offers Missing Patches, instead of opening an empty plugin. Missing Patches' Locate File starts in the folder the file was last in.</li><li><strong>Unplugged drives.</strong> Patchdex handles a drive that's unplugged at launch and reconnects it when it's plugged back in.</li><li><strong>Edits you didn't save.</strong> Loading a sound from the assistant or All Patches over an edited patch asks first, and the sound never gets saved into the wrong patch.</li><li><strong>Held notes.</strong> Changing sounds, unplugging a controller or stopping a preview releases every held note and the sustain pedal.</li><li><strong>AI agents with more access.</strong> If you give Claude or another AI agent access to your files, Patchdex's library folder now has a guide (AGENTS.md) that tells it what's safe to touch and how to back up first.</li></ul>
+<h2 class="uk-margin-bottom uk-margin-large-top">Fixes</h2>
+<ul class="uk-list uk-list-disc uk-margin-bottom"><li><strong>One plugin window.</strong> All Patches, My Library and the assistant share one plugin window, so the same plugin no longer opens twice.</li><li><strong>Logic sends.</strong> Track renames are more careful: they wait for Logic's project window and never type into a dialog or a plugin window.</li><li><strong>Logic preview runs</strong> stop if you pick another track or project, and pick up where they left off.</li><li><strong>Live and previews.</strong> Turning on Live during a preview run asks first, instead of doing nothing.</li><li><strong>Kontakt.</strong> Library names show on Kontakt patches in My Library. Pianobook-style folder names become the author instead of a tag.</li><li><strong>Sounds from All Patches</strong> keep their designer as the author when you add them to My Library.</li><li><strong>Clearer error messages.</strong> Alerts in Instruments &amp; Categories and Patch Details now say what the problem is, like "Name Already In Use."</li><li><strong>Save failures</strong> warn you again if they keep happening, not just once per launch.</li><li><strong>Feedback reports.</strong> AI conversations are left out unless you select them.</li><li><strong>AI privacy.</strong> Home-folder paths sent to the AI are shortened to ~.</li><li><strong>Sampler.</strong> Better at finding samples, plays CAF and WAV in Quick Sampler, and no more test tone when a load fails.</li><li><strong>Previews.</strong> 96 kHz previews play, and they take less space.</li><li>Lots of smaller fixes to lists, filter bars, windows and wording.</li></ul>
+<h2 class="uk-margin-bottom uk-margin-large-top">Known Issues</h2>
+<div class="uk-margin-bottom"><p>We keep a list of issues we already know about, with workarounds, in the <a href="beta-known-issues.html">Known Issues list</a>. The two you're most likely to meet:</p></div>
+<ul class="uk-list uk-list-disc uk-margin-bottom"><li>Closing a Kontakt 8 window asks to save even when nothing changed. It's safe to click Don't Save.</li><li>On macOS 15, some Kontakt previews won't play. The sounds themselves still load and play fine.</li></ul>
+<div class="uk-text-small uk-text-muted uk-margin-bottom uk-margin-large-top tm-line uk-text-center"><p><a href="index.html">Back to Home</a></p></div></div></div></div></div></main>
+<footer class="tm-footer"></footer>
+<script src="js/core.daedd7bd.js"></script>
+<script data-goatcounter="https://patchdex.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
